@@ -18,6 +18,21 @@ A web application to manage daily expenses.
 - Dashboard with Pie Chart
 - User-specific Expense Management
 - JSON API
+## Screenshots
+
+Screenshots of the application are available in the `screenshots/` folder:
+
+- Register
+- Login
+- Dashboard with Pie Chart
+- Expense List
+- Add Expense
+- Edit Expense
+- Delete Confirmation
+- Filter Results
+- Admin Panel
+- API Output
+- Tests Passing
 
 ## Installation
 1. Clone the repository.
